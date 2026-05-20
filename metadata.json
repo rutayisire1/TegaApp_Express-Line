@@ -1,0 +1,10 @@
+{
+  "name": "TegaApp_Express Line",
+  "description": "Real-time public transport information for Kigali commuters. Track buses, check routes, and manage your commute efficiency.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
